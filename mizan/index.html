@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Mizan ميزان — Saad Alshehri</title>
+
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #fafafa;
+            --surface-hover: #f4f4f5;
+            --text: #09090b;
+            --muted: #71717a;
+            --border: #e4e4e7;
+            --btn-bg: #09090b;
+            --btn-text: #ffffff;
+            --btn-hover: #27272a;
+        }
+
+        [data-theme="dark"] {
+            --bg: #09090b;
+            --surface: #121215;
+            --surface-hover: #18181b;
+            --text: #fafafa;
+            --muted: #a1a1aa;
+            --border: #27272a;
+            --btn-bg: #fafafa;
+            --btn-text: #09090b;
+            --btn-hover: #e4e4e7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        [dir="rtl"] body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Arabic", "Segoe UI", sans-serif;
+        }
+
+        .container {
+            width: min(100% - 40px, 880px);
+            margin: 0 auto;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: color-mix(in srgb, var(--bg) 88%, transparent);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 68px;
+        }
+
+        .brand {
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--text);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            text-decoration: none;
+            padding: 7px 12px;
+            border-radius: 8px;
+            transition: background-color 0.15s ease;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            background: var(--surface-hover);
+        }
+
+        .control-btn {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 7px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+            white-space: nowrap;
+        }
+
+        .control-btn:hover {
+            background: var(--surface-hover);
+        }
+
+        main {
+            padding: 56px 0 80px;
+        }
+
+        .app-hero {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 44px;
+        }
+
+        .app-icon {
+            width: 88px;
+            height: 88px;
+            border-radius: 20px;
+            object-fit: cover;
+            border: 1px solid var(--border);
+            flex-shrink: 0;
+        }
+
+        h1 {
+            font-size: clamp(28px, 4.5vw, 40px);
+            font-weight: 750;
+            letter-spacing: -0.03em;
+            line-height: 1.15;
+            margin: 0 0 8px;
+        }
+
+        .app-lead {
+            font-size: 16px;
+            color: var(--muted);
+            margin: 0 0 20px;
+            max-width: 560px;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.15s ease;
+        }
+
+        .btn-primary {
+            background: var(--btn-bg);
+            color: var(--btn-text);
+        }
+
+        .btn-primary:hover {
+            background: var(--btn-hover);
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--surface-hover);
+        }
+
+        .section-label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+            margin: 0 0 18px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-bottom: 44px;
+        }
+
+        .feature-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+        }
+
+        .feature-card h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0 0 6px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        .info-panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .info-panel h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0 0 4px;
+        }
+
+        .info-panel p {
+            font-size: 14px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 28px 0;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .footer-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            color: var(--text);
+        }
+
+        @media (max-width: 680px) {
+            main {
+                padding: 40px 0 60px;
+            }
+
+            .app-hero,
+            .info-panel {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a class="brand" href="../" data-en="Saad Alshehri" data-ar="سعد الشهري">
+            Saad Alshehri
+        </a>
+
+        <div class="nav-controls">
+            <a class="nav-link" href="../" data-en="Home" data-ar="الرئيسية">Home</a>
+            <button class="control-btn" id="themeButton" onclick="toggleTheme()">Dark</button>
+            <button class="control-btn" id="languageButton" onclick="toggleLanguage()">العربية</button>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <section class="app-hero">
+        <img src="../assets/mizan-logo.png" alt="Mizan ميزان" class="app-icon">
+        <div>
+            <h1>Mizan ميزان</h1>
+            <p class="app-lead"
+               data-en="Health & fitness tracking with local on-device storage."
+               data-ar="متابعة الصحة واللياقة البدنية مع تخزين محلي على الجهاز.">
+                Health &amp; fitness tracking with local on-device storage.
+            </p>
+            <div class="hero-actions">
+                <a href="../support.html?app=mizan" class="btn-primary" data-en="Get Support" data-ar="طلب الدعم">
+                    Get Support
+                </a>
+                <a href="./privacy-policy.html" class="btn-secondary" data-en="Privacy Policy" data-ar="سياسة الخصوصية">
+                    Privacy Policy
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <p class="section-label" data-en="Highlights" data-ar="أبرز المزايا">Highlights</p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <h2 data-en="Local On-Device Storage" data-ar="تخزين محلي على الجهاز">
+                    Local On-Device Storage
+                </h2>
+                <p data-en="Your health and fitness data stays on your device under your control."
+                   data-ar="تبقى بيانات صحتك ولياقتك على جهازك وتحت تحكمك الكامل.">
+                    Your health and fitness data stays on your device under your control.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h2 data-en="Bilingual Experience" data-ar="تجربة ثنائية اللغة">
+                    Bilingual Experience
+                </h2>
+                <p data-en="Designed to support both English and Arabic seamlessly."
+                   data-ar="مصمم لدعم اللغتين العربية والإنجليزية بسلاسة.">
+                    Designed to support both English and Arabic seamlessly.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h2 data-en="Clear Daily Focus" data-ar="تركيز يومي واضح">
+                    Clear Daily Focus
+                </h2>
+                <p data-en="A distraction-free interface built for everyday health and fitness tracking."
+                   data-ar="واجهة بسيطة وخالية من المشتتات لمتابعة الصحة واللياقة يومياً.">
+                    A distraction-free interface built for everyday health and fitness tracking.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h2 data-en="Light & Dark Modes" data-ar="الوضع الفاتح والداكن">
+                    Light &amp; Dark Modes
+                </h2>
+                <p data-en="Switch comfortably between light and dark appearances anytime."
+                   data-ar="بدّل بسهولة بين المظهر الفاتح والداكن في أي وقت.">
+                    Switch comfortably between light and dark appearances anytime.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-panel">
+        <div>
+            <h2 data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</h2>
+            <p data-en="Read how Mizan ميزان handles your data and privacy."
+               data-ar="اطلع على كيفية تعامل تطبيق ميزان مع بياناتك وخصوصيتك.">
+                Read how Mizan ميزان handles your data and privacy.
+            </p>
+        </div>
+        <a href="./privacy-policy.html" class="btn-secondary" data-en="View Policy" data-ar="عرض السياسة">
+            View Policy
+        </a>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>
+            © <span id="year"></span>
+            <span data-en="Saad Alshehri. All rights reserved." data-ar="سعد الشهري. جميع الحقوق محفوظة.">
+                Saad Alshehri. All rights reserved.
+            </span>
+        </div>
+        <div class="footer-links">
+            <a href="../" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="./" data-en="Mizan ميزان" data-ar="Mizan ميزان">Mizan ميزان</a>
+            <a href="./privacy-policy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+            <a href="../support.html?app=mizan" data-en="Support" data-ar="الدعم">Support</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const LANG_KEY = "saad-site-lang";
+    const THEME_KEY = "saad-site-theme";
+
+    let currentLang = localStorage.getItem(LANG_KEY) || "en";
+    let currentTheme = localStorage.getItem(THEME_KEY) || "light";
+
+    function applyTheme(theme) {
+        currentTheme = theme;
+        document.documentElement.setAttribute("data-theme", theme);
+        document.querySelector('meta[name="theme-color"]').setAttribute(
+            "content",
+            theme === "dark" ? "#09090b" : "#ffffff"
+        );
+        updateButtonLabels();
+        localStorage.setItem(THEME_KEY, theme);
+    }
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+        document.querySelectorAll("[data-en]").forEach(el => {
+            el.textContent = el.getAttribute("data-" + lang);
+        });
+
+        document.title = lang === "en" ? "Mizan ميزان — Saad Alshehri" : "ميزان Mizan — سعد الشهري";
+        updateButtonLabels();
+        localStorage.setItem(LANG_KEY, lang);
+    }
+
+    function updateButtonLabels() {
+        const themeBtn = document.getElementById("themeButton");
+        const langBtn = document.getElementById("languageButton");
+
+        if (currentLang === "en") {
+            themeBtn.textContent = currentTheme === "light" ? "Dark" : "Light";
+            langBtn.textContent = "العربية";
+        } else {
+            themeBtn.textContent = currentTheme === "light" ? "داكن" : "فاتح";
+            langBtn.textContent = "English";
+        }
+    }
+
+    function toggleTheme() {
+        applyTheme(currentTheme === "light" ? "dark" : "light");
+    }
+
+    function toggleLanguage() {
+        applyLanguage(currentLang === "en" ? "ar" : "en");
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    applyTheme(currentTheme);
+    applyLanguage(currentLang);
+</script>
+
+</body>
+</html>
