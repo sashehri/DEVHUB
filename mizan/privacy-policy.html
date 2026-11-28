@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Privacy Policy — Mizan ميزان</title>
+
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #fafafa;
+            --surface-hover: #f4f4f5;
+            --text: #09090b;
+            --muted: #71717a;
+            --border: #e4e4e7;
+            --btn-bg: #09090b;
+            --btn-text: #ffffff;
+            --btn-hover: #27272a;
+        }
+
+        [data-theme="dark"] {
+            --bg: #09090b;
+            --surface: #121215;
+            --surface-hover: #18181b;
+            --text: #fafafa;
+            --muted: #a1a1aa;
+            --border: #27272a;
+            --btn-bg: #fafafa;
+            --btn-text: #09090b;
+            --btn-hover: #e4e4e7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        [dir="rtl"] body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Arabic", "Segoe UI", sans-serif;
+        }
+
+        .container {
+            width: min(100% - 40px, 880px);
+            margin: 0 auto;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: color-mix(in srgb, var(--bg) 88%, transparent);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 68px;
+        }
+
+        .brand {
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--text);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            text-decoration: none;
+            padding: 7px 12px;
+            border-radius: 8px;
+            transition: background-color 0.15s ease;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            background: var(--surface-hover);
+        }
+
+        .control-btn {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 7px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+            white-space: nowrap;
+        }
+
+        .control-btn:hover {
+            background: var(--surface-hover);
+        }
+
+        main {
+            padding: 56px 0 80px;
+        }
+
+        .page-header {
+            max-width: 680px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 36px;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+            margin: 0 0 10px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 4.5vw, 40px);
+            font-weight: 750;
+            letter-spacing: -0.03em;
+            line-height: 1.15;
+            margin: 0 0 10px;
+        }
+
+        .updated {
+            font-size: 14px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        .policy-content {
+            max-width: 680px;
+        }
+
+        .policy-section {
+            margin-bottom: 32px;
+        }
+
+        .policy-section h2 {
+            font-size: 19px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin: 0 0 10px;
+        }
+
+        .policy-section p {
+            margin: 0 0 12px;
+            color: var(--text);
+        }
+
+        .policy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-section a {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 28px 0;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .footer-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            color: var(--text);
+        }
+
+        @media (max-width: 680px) {
+            main {
+                padding: 40px 0 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a class="brand" href="../" data-en="Saad Alshehri" data-ar="سعد الشهري">
+            Saad Alshehri
+        </a>
+
+        <div class="nav-controls">
+            <a class="nav-link" href="../" data-en="Home" data-ar="الرئيسية">Home</a>
+            <button class="control-btn" id="themeButton" onclick="toggleTheme()">Dark</button>
+            <button class="control-btn" id="languageButton" onclick="toggleLanguage()">العربية</button>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <div class="page-header">
+        <p class="eyebrow" data-en="Mizan ميزان" data-ar="ميزان Mizan">Mizan ميزان</p>
+        <h1 data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</h1>
+        <p class="updated"
+           data-en="Last updated: November 2026"
+           data-ar="آخر تحديث: نوفمبر 2026">
+            Last updated: November 2026
+        </p>
+    </div>
+
+    <div class="policy-content">
+        <section class="policy-section">
+            <h2 data-en="1. On-Device Data Storage" data-ar="١. تخزين البيانات محلياً على الجهاز">
+                1. On-Device Data Storage
+            </h2>
+            <p data-en="Mizan ميزان is designed so your health and fitness information is stored locally on your device. Your personal entries remain under your control on your device unless you choose to export or share them yourself."
+               data-ar="تم تصميم تطبيق ميزان بحيث تُحفظ بيانات الصحة واللياقة البدنية محلياً على جهازك. تبقى مدخلاتك الشخصية تحت تحكمك على جهازك ما لم تقرر تصديرها أو مشاركتها بنفسك.">
+                Mizan ميزان is designed so your health and fitness information is stored locally on your device. Your personal entries remain under your control on your device unless you choose to export or share them yourself.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2 data-en="2. No Account Required" data-ar="٢. لا يتطلب إنشاء حساب">
+                2. No Account Required
+            </h2>
+            <p data-en="You can use Mizan ميزان without creating an external developer account or submitting personal profile details to our servers."
+               data-ar="يمكنك استخدام تطبيق ميزان دون إنشاء حساب خارجي لدى المطور أو إرسال بيانات ملفك الشخصي إلى خوادمنا.">
+                You can use Mizan ميزان without creating an external developer account or submitting personal profile details to our servers.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2 data-en="3. Third-Party Services & Links" data-ar="٣. خدمات وروابط الجهات الخارجية">
+                3. Third-Party Services &amp; Links
+            </h2>
+            <p data-en="This website and support page may link to external services (such as your email client when contacting support). Any information you send voluntarily via email is used solely to respond to your inquiry."
+               data-ar="قد يحتوي هذا الموقع وصفحة الدعم على روابط لخدمات خارجية (مثل تطبيق البريد الإلكتروني عند التواصل مع الدعم). أي معلومات ترسلها طواعية عبر البريد الإلكتروني تُستخدم فقط للرد على استفسارك.">
+                This website and support page may link to external services (such as your email client when contacting support). Any information you send voluntarily via email is used solely to respond to your inquiry.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2 data-en="4. Contact" data-ar="٤. التواصل">
+                4. Contact
+            </h2>
+            <p>
+                <span data-en="If you have questions about this privacy policy or Mizan ميزان, visit the"
+                      data-ar="إذا كان لديك أي استفسار حول سياسة الخصوصية أو تطبيق ميزان، تفضل بزيارة">
+                    If you have questions about this privacy policy or Mizan ميزان, visit the
+                </span>
+                <a href="../support.html?app=mizan" data-en="Support page" data-ar="صفحة الدعم">Support page</a>
+                <span data-en="or email" data-ar="أو راسلنا عبر البريد">or email</span>
+                <a href="mailto:s.alshehri95@outlook.com">s.alshehri95@outlook.com</a>.
+            </p>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>
+            © <span id="year"></span>
+            <span data-en="Saad Alshehri. All rights reserved." data-ar="سعد الشهري. جميع الحقوق محفوظة.">
+                Saad Alshehri. All rights reserved.
+            </span>
+        </div>
+        <div class="footer-links">
+            <a href="../" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="./" data-en="Mizan ميزان" data-ar="Mizan ميزان">Mizan ميزان</a>
+            <a href="./privacy-policy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+            <a href="../support.html?app=mizan" data-en="Support" data-ar="الدعم">Support</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const LANG_KEY = "saad-site-lang";
+    const THEME_KEY = "saad-site-theme";
+
+    let currentLang = localStorage.getItem(LANG_KEY) || "en";
+    let currentTheme = localStorage.getItem(THEME_KEY) || "light";
+
+    function applyTheme(theme) {
+        currentTheme = theme;
+        document.documentElement.setAttribute("data-theme", theme);
+        document.querySelector('meta[name="theme-color"]').setAttribute(
+            "content",
+            theme === "dark" ? "#09090b" : "#ffffff"
+        );
+        updateButtonLabels();
+        localStorage.setItem(THEME_KEY, theme);
+    }
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+        document.querySelectorAll("[data-en]").forEach(el => {
+            el.textContent = el.getAttribute("data-" + lang);
+        });
+
+        document.title = lang === "en" ? "Privacy Policy — Mizan ميزان" : "سياسة الخصوصية — ميزان Mizan";
+        updateButtonLabels();
+        localStorage.setItem(LANG_KEY, lang);
+    }
+
+    function updateButtonLabels() {
+        const themeBtn = document.getElementById("themeButton");
+        const langBtn = document.getElementById("languageButton");
+
+        if (currentLang === "en") {
+            themeBtn.textContent = currentTheme === "light" ? "Dark" : "Light";
+            langBtn.textContent = "العربية";
+        } else {
+            themeBtn.textContent = currentTheme === "light" ? "داكن" : "فاتح";
+            langBtn.textContent = "English";
+        }
+    }
+
+    function toggleTheme() {
+        applyTheme(currentTheme === "light" ? "dark" : "light");
+    }
+
+    function toggleLanguage() {
+        applyLanguage(currentLang === "en" ? "ar" : "en");
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    applyTheme(currentTheme);
+    applyLanguage(currentLang);
+</script>
+
+</body>
+</html>
