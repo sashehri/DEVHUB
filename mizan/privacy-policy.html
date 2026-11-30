@@ -368,8 +368,25 @@
     const LANG_KEY = "saad-site-lang";
     const THEME_KEY = "saad-site-theme";
 
-    let currentLang = localStorage.getItem(LANG_KEY) || "en";
+    function normalizeLang(value) {
+        if (!value) return null;
+        const lower = value.toLowerCase();
+        if (lower === "ar" || lower.startsWith("ar-")) return "ar";
+        if (lower === "en" || lower === "eng" || lower.startsWith("en-")) return "en";
+        return null;
+    }
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const queryLang = normalizeLang(urlParams.get("lang"));
+
+    let currentLang = queryLang || normalizeLang(localStorage.getItem(LANG_KEY)) || "en";
     let currentTheme = localStorage.getItem(THEME_KEY) || "light";
+
+    function syncURLParam(lang) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", lang);
+        window.history.replaceState({}, "", url.toString());
+    }
 
     function applyTheme(theme) {
         currentTheme = theme;
@@ -382,18 +399,22 @@
         localStorage.setItem(THEME_KEY, theme);
     }
 
-    function applyLanguage(lang) {
-        currentLang = lang;
-        document.documentElement.lang = lang;
-        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    function applyLanguage(lang, updateURL = true) {
+        const normalized = normalizeLang(lang) || "en";
+        currentLang = normalized;
+        document.documentElement.lang = normalized;
+        document.documentElement.dir = normalized === "ar" ? "rtl" : "ltr";
 
         document.querySelectorAll("[data-en]").forEach(el => {
-            el.textContent = el.getAttribute("data-" + lang);
+            el.textContent = el.getAttribute("data-" + normalized);
         });
 
-        document.title = lang === "en" ? "Privacy Policy — Mizan ميزان" : "سياسة الخصوصية — ميزان Mizan";
+        document.title = normalized === "en" ? "Privacy Policy — Mizan ميزان" : "سياسة الخصوصية — ميزان Mizan";
         updateButtonLabels();
-        localStorage.setItem(LANG_KEY, lang);
+        localStorage.setItem(LANG_KEY, normalized);
+        if (updateURL) {
+            syncURLParam(normalized);
+        }
     }
 
     function updateButtonLabels() {
@@ -414,12 +435,12 @@
     }
 
     function toggleLanguage() {
-        applyLanguage(currentLang === "en" ? "ar" : "en");
+        applyLanguage(currentLang === "en" ? "ar" : "en", true);
     }
 
     document.getElementById("year").textContent = new Date().getFullYear();
     applyTheme(currentTheme);
-    applyLanguage(currentLang);
+    applyLanguage(currentLang, Boolean(queryLang));
 </script>
 
 </body>
