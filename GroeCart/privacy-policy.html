@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — GroeCart غروكارت</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #111815;
+            --text-muted: #5A6961;
+            --accent: #1E6B47;
+            --border: #DCE5DF;
+            --card-bg: #F8FAF7;
+        }
+        [data-theme="dark"] {
+            --bg: #000000;
+            --text: #F3F6F4;
+            --text-muted: #9BA8A0;
+            --accent: #34C77B;
+            --border: #242C27;
+            --card-bg: #121512;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .controls {
+            display: flex;
+            gap: 12px;
+        }
+        .controls button {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 8px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .controls button:hover {
+            background: var(--border);
+        }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 1.25rem;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: var(--accent);
+        }
+        p {
+            margin-bottom: 16px;
+        }
+        ul {
+            margin-bottom: 16px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .arabic {
+            direction: rtl;
+            text-align: right;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">GroeCart غروكارت</div>
+    <div class="controls">
+        <button onclick="toggleDarkMode()">Dark</button>
+        <button onclick="toggleLanguage()" id="langBtn">العربية</button>
+    </div>
+</header>
+
+<main id="english-content">
+    <h1>Privacy Policy</h1>
+    <div class="last-updated">Last updated: December 7, 2026</div>
+
+    <p>GroeCart ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how your information is handled when you use the GroeCart application.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We do not collect, store, or transmit any personal data to our servers. All grocery lists, items, and preferences (such as language and dark mode) are stored locally on your device using Apple's built-in storage (UserDefaults). We do not have access to this data.</p>
+
+    <h2>2. In-App Purchases</h2>
+    <p>GroeCart offers premium features via in-app purchases (Subscription and Lifetime). All transactions are processed securely by Apple through the App Store. We do not collect, process, or store your payment information. Apple's Privacy Policy governs the data processed during a transaction.</p>
+
+    <h2>3. Analytics and Tracking</h2>
+    <p>We do not use any third-party analytics, tracking tools, or advertising SDKs. We do not track your behavior across other apps or websites.</p>
+
+    <h2>4. Data Retention and Deletion</h2>
+    <p>Since your data is stored entirely on your device, you have full control over it. You can delete your data at any time by using the "Clear All Items" button within the app, or by deleting the app from your device.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:saadalshehri91@gmail.com">saadalshehri91@gmail.com</a></p>
+</main>
+
+<main id="arabic-content" class="arabic" style="display: none;">
+    <h1>سياسة الخصوصية</h1>
+    <div class="last-updated">آخر تحديث: 7 ديسمبر 2026</div>
+
+    <p>نحن في غروكارت ("نحن" أو "لنا") ملتزمون بحماية خصوصيتك. توضح سياسة الخصوصية هذه كيفية التعامل مع معلوماتك عند استخدامك لتطبيق غروكارت.</p>
+
+    <h2>1. المعلومات التي نجمعها</h2>
+    <p>نحن لا نجمع أو نخزن أو نرسل أي بيانات شخصية إلى خوادمنا. يتم تخزين جميع قوائم البقالة والعناصر والتفضيلات (مثل اللغة والوضع الداكن) محلياً على جهازك باستخدام مساحة التخزين المدمجة في Apple (UserDefaults). لا يمكننا الوصول إلى هذه البيانات.</p>
+
+    <h2>2. المشتريات داخل التطبيق</h2>
+    <p>يقدم GroeCart ميزات مميزة عبر عمليات الشراء داخل التطبيق (الاشتراك والشراء مدى الحياة). تتم معالجة جميع المعاملات بشكل آمن بواسطة Apple عبر App Store. نحن لا نجمع أو نعالج أو نخزن معلومات الدفع الخاصة بك. تخضع البيانات التي تتم معالجتها أثناء المعاملة لسياسة الخصوصية الخاصة بـ Apple.</p>
+
+    <h2>3. التحليلات والتتبع</h2>
+    <p>لا نستخدم أي أدوات تحليلات أو تتبع أو حزم إعلانية تابعة لجهات خارجية. نحن لا نتتبع سلوكك عبر التطبيقات أو المواقع الأخرى.</p>
+
+    <h2>4. الاحتفاظ بالبيانات وحذفها</h2>
+    <p>نظراً لأن بياناتك يتم تخزينها بالكامل على جهازك، فإن لديك التحكم الكامل فيها. يمكنك حذف بياناتك في أي وقت باستخدام زر "مسح جميع العناصر" داخل التطبيق، أو عن طريق حذف التطبيق من جهازك.</p>
+
+    <h2>5. التغييرات في هذه السياسة</h2>
+    <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سنخطرك بأي تغييرات عن طريق نشر سياسة الخصوصية الجديدة في هذه الصفحة.</p>
+
+    <h2>6. اتصل بنا</h2>
+    <p>إذا كانت لديك أي أسئلة حول سياسة الخصوصية هذه، يرجى التواصل معنا عبر: <a href="mailto:saadalshehri91@gmail.com">saadalshehri91@gmail.com</a></p>
+</main>
+
+<footer>
+    © 2026 Saad Alshehri. All rights reserved.
+</footer>
+
+<script>
+    // Dark Mode Toggle
+    function toggleDarkMode() {
+        const body = document.body;
+        if (body.getAttribute('data-theme') === 'dark') {
+            body.removeAttribute('data-theme');
+            localStorage.setItem('theme', 'light');
+        } else {
+            body.setAttribute('data-theme', 'dark');
+            localStorage.setItem('theme', 'dark');
+        }
+    }
+
+    // Language Toggle
+    function toggleLanguage() {
+        const en = document.getElementById('english-content');
+        const ar = document.getElementById('arabic-content');
+        const btn = document.getElementById('langBtn');
+        
+        if (en.style.display === 'none') {
+            en.style.display = 'block';
+            ar.style.display = 'none';
+            btn.innerText = 'العربية';
+            document.documentElement.lang = 'en';
+        } else {
+            en.style.display = 'none';
+            ar.style.display = 'block';
+            btn.innerText = 'English';
+            document.documentElement.lang = 'ar';
+        }
+    }
+
+    // Load saved theme preference
+    if (localStorage.getItem('theme') === 'dark') {
+        document.body.setAttribute('data-theme', 'dark');
+    }
+</script>
+
+</body>
+</html>
