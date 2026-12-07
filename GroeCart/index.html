@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GroeCart غروكارت — Saad Alshehri</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #111815;
+            --text-muted: #5A6961;
+            --accent: #1E6B47;
+            --border: #DCE5DF;
+            --card-bg: #F8FAF7;
+        }
+        [data-theme="dark"] {
+            --bg: #000000;
+            --text: #F3F6F4;
+            --text-muted: #9BA8A0;
+            --accent: #34C77B;
+            --border: #242C27;
+            --card-bg: #121512;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .logo { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.5px; }
+        .controls { display: flex; gap: 12px; }
+        .controls button {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 8px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .controls button:hover { background: var(--border); }
+
+        /* Main layout */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 8px; letter-spacing: -1px; }
+        .subtitle { color: var(--text-muted); font-size: 1.1rem; margin-bottom: 32px; }
+        .hero-actions { display: flex; gap: 12px; margin-bottom: 60px; flex-wrap: wrap; }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            text-align: center;
+            transition: opacity 0.2s;
+        }
+        .btn-primary { background: var(--accent); color: #ffffff; }
+        .btn-secondary { background: var(--card-bg); color: var(--text); border: 1px solid var(--border); }
+        .btn:hover { opacity: 0.9; text-decoration: none; }
+
+        /* Highlights */
+        .section-title { font-size: 1.5rem; margin-bottom: 24px; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+            transition: transform 0.2s;
+        }
+        .card:hover { transform: translateY(-2px); }
+        .card h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.1rem; }
+        .card p { color: var(--text-muted); margin: 0; font-size: 0.95rem; }
+
+        /* Privacy callout */
+        .privacy-callout {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 60px;
+        }
+        .privacy-callout h2 { margin-top: 0; }
+        .privacy-callout p { color: var(--text-muted); margin-bottom: 16px; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+        }
+        footer a { color: var(--text-muted); margin: 0 8px; }
+        footer a:hover { color: var(--accent); }
+
+        /* Arabic text direction */
+        .arabic { direction: rtl; text-align: right; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">GroeCart غروكارت</div>
+    <div class="controls">
+        <button onclick="toggleDarkMode()">Dark</button>
+        <button onclick="toggleLanguage()" id="langBtn">العربية</button>
+    </div>
+</header>
+
+<!-- English Content -->
+<main id="english-content">
+    <h1>GroeCart</h1>
+    <p class="subtitle">Smart bilingual grocery lists — sort, share, and shop smarter.</p>
+
+    <div class="hero-actions">
+        <a href="support.html" class="btn btn-primary">Get Support</a>
+        <a href="privacy-policy.html" class="btn btn-secondary">Privacy Policy</a>
+    </div>
+
+    <h2 class="section-title">Highlights</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🧠 Auto-Sorting</h3>
+            <p>Paste messy lists and GroeCart instantly categorizes items into a clean Bento grid.</p>
+        </div>
+        <div class="card">
+            <h3>📂 Unlimited Lists</h3>
+            <p>Create a list for every occasion — weekly shops, Ramadan, parties, or household items.</p>
+        </div>
+        <div class="card">
+            <h3>🌍 Bilingual & RTL</h3>
+            <p>Fully supports English and Arabic with proper right-to-left layout and localized categories.</p>
+        </div>
+        <div class="card">
+            <h3>🔒 Local & Private</h3>
+            <p>All your data stays on your device. No accounts, no tracking, no ads — ever.</p>
+        </div>
+        <div class="card">
+            <h3>🌓 Light & Dark Modes</h3>
+            <p>Choose the appearance that suits your eyes, from bright store aisles to late-night planning.</p>
+        </div>
+        <div class="card">
+            <h3>📤 Share & Export</h3>
+            <p>Send formatted lists to family via WhatsApp or Messages with a single tap.</p>
+        </div>
+    </div>
+
+    <div class="privacy-callout">
+        <h2>Privacy Policy</h2>
+        <p>Read how GroeCart handles your data and why your privacy is our priority.</p>
+        <a href="privacy-policy.html" class="btn btn-secondary">View Policy</a>
+    </div>
+</main>
+
+<!-- Arabic Content -->
+<main id="arabic-content" class="arabic" style="display: none;">
+    <h1>غروكارت</h1>
+    <p class="subtitle">قوائم بقالة ذكية ثنائية اللغة — فرز ومشاركة وتسوق أذكى.</p>
+
+    <div class="hero-actions">
+        <a href="support.html" class="btn btn-primary">الدعم</a>
+        <a href="privacy-policy.html" class="btn btn-secondary">سياسة الخصوصية</a>
+    </div>
+
+    <h2 class="section-title">المميزات</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🧠 فرز تلقائي</h3>
+            <p>الصق قوائمك غير المنظمة وسيقوم غروكارت بفرزها فوراً إلى بطاقات مرتبة.</p>
+        </div>
+        <div class="card">
+            <h3>📂 قوائم غير محدودة</h3>
+            <p>أنشئ قائمة لكل مناسبة — مشتريات الأسبوع، رمضان، الحفلات، أو أدوات المنزل.</p>
+        </div>
+        <div class="card">
+            <h3>🌍 ثنائي اللغة ودعم RTL</h3>
+            <p>يدعم العربية والإنجليزية بالكامل مع تخطيط من اليمين لليسار وفئات مترجمة.</p>
+        </div>
+        <div class="card">
+            <h3>🔒 محلي وخاص</h3>
+            <p>جميع بياناتك تبقى على جهازك. لا حسابات، لا تتبع، لا إعلانات — أبداً.</p>
+        </div>
+        <div class="card">
+            <h3>🌓 الوضع الفاتح والداكن</h3>
+            <p>اختر المظهر الذي يناسب عينيك، من الممرات المضيئة إلى التخطيط الليلي.</p>
+        </div>
+        <div class="card">
+            <h3>📤 مشاركة وتصدير</h3>
+            <p>أرسل قوائمك المنسقة للعائلة عبر واتساب أو الرسائل بضغطة واحدة.</p>
+        </div>
+    </div>
+
+    <div class="privacy-callout">
+        <h2>سياسة الخصوصية</h2>
+        <p>اقرأ كيف يتعامل غروكارت مع بياناتك ولماذا خصوصيتك هي أولويتنا.</p>
+        <a href="privacy-policy.html" class="btn btn-secondary">عرض السياسة</a>
+    </div>
+</main>
+
+<footer>
+    © 2026 Saad Alshehri. All rights reserved. <br>
+    <a href="index.html">Home</a> |
+    <a href="support.html">Support</a> |
+    <a href="privacy-policy.html">Privacy Policy</a>
+</footer>
+
+<script>
+    // Dark Mode Toggle
+    function toggleDarkMode() {
+        const body = document.body;
+        if (body.getAttribute('data-theme') === 'dark') {
+            body.removeAttribute('data-theme');
+            localStorage.setItem('theme', 'light');
+        } else {
+            body.setAttribute('data-theme', 'dark');
+            localStorage.setItem('theme', 'dark');
+        }
+    }
+
+    // Language Toggle
+    function toggleLanguage() {
+        const en = document.getElementById('english-content');
+        const ar = document.getElementById('arabic-content');
+        const btn = document.getElementById('langBtn');
+        
+        if (en.style.display === 'none') {
+            en.style.display = 'block';
+            ar.style.display = 'none';
+            btn.innerText = 'العربية';
+            document.documentElement.lang = 'en';
+        } else {
+            en.style.display = 'none';
+            ar.style.display = 'block';
+            btn.innerText = 'English';
+            document.documentElement.lang = 'ar';
+        }
+    }
+
+    // Load saved theme preference
+    if (localStorage.getItem('theme') === 'dark') {
+        document.body.setAttribute('data-theme', 'dark');
+    }
+</script>
+
+</body>
+</html>
