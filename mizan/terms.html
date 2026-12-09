@@ -11,6 +11,7 @@
             --text: #111815;
             --text-muted: #5A6961;
             --accent: #1E6B47;
+            --link: #0066cc;
             --border: #DCE5DF;
             --card-bg: #F8FAF7;
         }
@@ -19,6 +20,7 @@
             --text: #F3F6F4;
             --text-muted: #9BA8A0;
             --accent: #34C77B;
+            --link: #60a5fa;
             --border: #242C27;
             --card-bg: #121512;
         }
@@ -47,6 +49,7 @@
             font-weight: 700;
             letter-spacing: -0.5px;
             color: var(--text);
+            text-decoration: none;
         }
         .logo:hover {
             text-decoration: none;
@@ -69,6 +72,7 @@
             font-size: 0.9rem;
             font-weight: 600;
             line-height: 1.2;
+            text-decoration: none;
             transition: all 0.2s;
         }
         .controls button:hover,
@@ -121,13 +125,13 @@
         li {
             margin-bottom: 6px;
         }
-        a {
-            color: var(--accent);
-            text-decoration: none;
+        main a {
+            color: var(--link);
+            text-decoration: underline;
             word-break: break-word;
         }
-        a:hover {
-            text-decoration: underline;
+        main a:hover {
+            opacity: 0.85;
         }
         .arabic {
             direction: rtl;
@@ -149,6 +153,13 @@
             gap: 8px 20px;
             margin-bottom: 16px;
         }
+        .footer-links a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
         .footer-links a[aria-current="page"] {
             color: var(--text);
             font-weight: 600;
@@ -163,7 +174,7 @@
     <div class="controls">
         <a data-link="https://sashehri.github.io/DEVHUB/" href="https://sashehri.github.io/DEVHUB/"
            data-en="Home" data-ar="الرئيسية">Home</a>
-        <button type="button" onclick="toggleDarkMode()" data-en="Dark" data-ar="داكن">Dark</button>
+        <button type="button" onclick="toggleDarkMode()" id="themeBtn" data-en="Dark" data-ar="داكن">Dark</button>
         <button type="button" onclick="toggleLanguage()" id="langBtn">العربية</button>
     </div>
 </header>
@@ -174,7 +185,7 @@
     <h1>Terms of Use</h1>
     <div class="last-updated">Effective as of: December 9, 2026</div>
 
-    <p>By downloading, installing, or using the Mizan ميزان mobile application ("App"), you agree to these Terms of Use. If you do not agree to these terms, please do not use the App.</p>
+    <p>By downloading, installing, or using the Mizan ميزان mobile application (“App”), you agree to these Terms of Use. If you do not agree to these terms, please do not use the App.</p>
 
     <h2>1. License to Use</h2>
     <p>The developer of Mizan grants you a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes on iOS devices that you own or control.</p>
@@ -187,9 +198,9 @@
     <p>The App offers the following options for accessing premium features:</p>
     <h3>Mizan Premium</h3>
     <ul>
-        <li><strong>Monthly Subscription:</strong> An auto-renewing subscription billed monthly at the price displayed in the App.</li>
-        <li><strong>Yearly Subscription:</strong> An auto-renewing subscription billed annually at the price displayed in the App.</li>
-        <li><strong>Lifetime Purchase:</strong> A one-time purchase providing access to premium features for as long as the App is offered.</li>
+        <li>Monthly Subscription: An auto-renewing subscription billed monthly at the price displayed in the App.</li>
+        <li>Yearly Subscription: An auto-renewing subscription billed annually at the price displayed in the App.</li>
+        <li>Lifetime Purchase: A one-time purchase providing access to premium features for as long as the App is offered.</li>
     </ul>
     <p>Prices are displayed on the App Store and may vary by region. The exact price applicable to you will be shown before you confirm the purchase. Subscription prices may change, and any change to the price of an existing subscription is handled through Apple and, where required, subject to your consent. The Lifetime Purchase price is paid once at the time of purchase and does not change afterwards.</p>
 
@@ -222,12 +233,12 @@
     <ol>
         <li>Open the Settings app on your iOS device.</li>
         <li>Tap your name at the top.</li>
-        <li>Tap "Subscriptions".</li>
+        <li>Tap “Subscriptions”.</li>
         <li>Select the subscription you want to manage.</li>
-        <li>Tap "Cancel Subscription" to stop auto-renewal.</li>
+        <li>Tap “Cancel Subscription” to stop auto-renewal.</li>
     </ol>
     <p>Cancellation takes effect at the end of the current billing period, and you keep access to premium features until then. Unused portions of a subscription period are not refunded by the developer; refund requests are handled by Apple (see Refund Policy below).</p>
-    <p><strong>Note:</strong> Lifetime purchases cannot be canceled as they are one-time payments that do not auto-renew.</p>
+    <p>Note: Lifetime purchases cannot be canceled as they are one-time payments that do not auto-renew.</p>
 
     <h2>7. Health and Fitness Disclaimer</h2>
     <p>Mizan is not a medical device and does not provide medical advice, diagnosis, or treatment. All calculations (including BMI), step tracking, workout routines, and water intake goals are for informational and general wellness purposes only. You should consult a physician or qualified healthcare provider before starting any new fitness or nutrition program, and you should stop exercising and seek medical advice if you experience pain, dizziness, or discomfort. You agree to use the App and its features at your own risk.</p>
@@ -253,10 +264,10 @@
     <p>The App is rated 9+ on the App Store, and the age rating shown for your country or region applies to you. By using the App, you confirm that you meet the age rating that applies in your region. Purchases must be made by an adult or with the permission of a parent or guardian, and parents and guardians are encouraged to supervise the use of fitness and weight tracking features by younger users.</p>
 
     <h2>12. Privacy</h2>
-    <p>Your use of the App is also governed by the <a data-link="https://sashehri.github.io/DEVHUB/mizan/privacy-policy.html" href="https://sashehri.github.io/DEVHUB/mizan/privacy-policy.html">Privacy Policy</a>. Please review it to understand how data is handled.</p>
+    <p>Your use of the App is also governed by the Privacy Policy, which is available in the App. Please review it to understand how data is handled.</p>
 
     <h2>13. Disclaimer of Warranties</h2>
-    <p>The App is provided "AS IS" and "AS AVAILABLE" without warranties of any kind, either express or implied. The developer of Mizan does not warrant that the App will be uninterrupted, error-free, or free of harmful components.</p>
+    <p>The App is provided “AS IS” and “AS AVAILABLE” without warranties of any kind, either express or implied. The developer of Mizan does not warrant that the App will be uninterrupted, error-free, or free of harmful components.</p>
 
     <h2>14. Limitation of Liability</h2>
     <p>To the maximum extent permitted by law, the developer of Mizan shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the App, including but not limited to loss of data, loss of profits, or device damage.</p>
@@ -268,7 +279,7 @@
     <p>The developer of Mizan reserves the right to modify, suspend, or discontinue the App or any features at any time, and will give advance notice of significant changes where reasonably possible. Nothing in these Terms affects any rights you may have under applicable consumer protection laws.</p>
 
     <h2>17. Changes to These Terms</h2>
-    <p>These Terms of Use may be updated from time to time. Changes will be posted on this page with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated terms.</p>
+    <p>These Terms of Use may be updated from time to time. Changes will be posted in the App with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated terms.</p>
 
     <h2>18. Termination</h2>
     <p>Your license to use the App terminates automatically if you violate these Terms of Use. Upon termination, you must stop using the App and delete it from your devices. Active subscriptions will remain valid until the end of the billing period.</p>
@@ -277,14 +288,14 @@
     <p>These Terms of Use are governed by applicable laws. Any disputes arising from these terms or your use of the App will be resolved in accordance with these laws.</p>
 
     <h2>20. Contact Us</h2>
-    <p>If you have any questions about these Terms of Use, visit the <a data-link="https://sashehri.github.io/DEVHUB/support.html?app=mizan" href="https://sashehri.github.io/DEVHUB/support.html?app=mizan">Support page</a> or email <a href="mailto:saadalshehri91@gmail.com">saadalshehri91@gmail.com</a>.</p>
+    <p>If you have any questions about these Terms of Use, email <a href="mailto:saadalshehri91@gmail.com">saadalshehri91@gmail.com</a>.</p>
 </main>
 
 <main id="arabic-content" class="arabic" style="display: none;">
     <h1>شروط الاستخدام</h1>
     <div class="last-updated">اعتباراً من: 9 ديسمبر 2026</div>
 
-    <p>بتنزيل تطبيق ميزان (Mizan) للهاتف المحمول ("التطبيق") أو تثبيته أو استخدامه، فإنك توافق على شروط الاستخدام هذه. إذا كنت لا توافق على هذه الشروط، يرجى عدم استخدام التطبيق.</p>
+    <p>بتنزيل تطبيق ميزان (Mizan) للهاتف المحمول («التطبيق») أو تثبيته أو استخدامه، فإنك توافق على شروط الاستخدام هذه. إذا كنت لا توافق على هذه الشروط، يرجى عدم استخدام التطبيق.</p>
 
     <h2>1. ترخيص الاستخدام</h2>
     <p>يمنحك مطوّر تطبيق ميزان ترخيصاً محدوداً وغير حصري وغير قابل للنقل وقابل للإلغاء لاستخدام التطبيق للأغراض الشخصية وغير التجارية على أجهزة iOS التي تملكها أو تتحكم فيها.</p>
@@ -297,9 +308,9 @@
     <p>يقدم التطبيق الخيارات التالية للوصول إلى الميزات المميزة:</p>
     <h3>ميزان بريميوم (Mizan Premium)</h3>
     <ul>
-        <li><strong>الاشتراك الشهري:</strong> اشتراك متجدد تلقائياً يتم فوترته شهرياً بالسعر المعروض في التطبيق.</li>
-        <li><strong>الاشتراك السنوي:</strong> اشتراك متجدد تلقائياً يتم فوترته سنوياً بالسعر المعروض في التطبيق.</li>
-        <li><strong>الشراء مدى الحياة:</strong> شراء لمرة واحدة يوفر الوصول إلى الميزات المميزة طالما كان التطبيق متاحاً.</li>
+        <li>الاشتراك الشهري: اشتراك متجدد تلقائياً يتم فوترته شهرياً بالسعر المعروض في التطبيق.</li>
+        <li>الاشتراك السنوي: اشتراك متجدد تلقائياً يتم فوترته سنوياً بالسعر المعروض في التطبيق.</li>
+        <li>الشراء مدى الحياة: شراء لمرة واحدة يوفر الوصول إلى الميزات المميزة طالما كان التطبيق متاحاً.</li>
     </ul>
     <p>تُعرض الأسعار في App Store وقد تختلف حسب المنطقة. سيظهر لك السعر الدقيق المطبّق عليك قبل تأكيد الشراء. قد تتغير أسعار الاشتراكات، وتتم إدارة أي تغيير في سعر اشتراك قائم من خلال Apple، وبموافقتك عندما يتطلب ذلك. يُدفع سعر الشراء مدى الحياة مرة واحدة عند الشراء ولا يتغير بعد ذلك.</p>
 
@@ -332,12 +343,12 @@
     <ol>
         <li>افتح تطبيق الإعدادات على جهاز iOS الخاص بك.</li>
         <li>اضغط على اسمك في الأعلى.</li>
-        <li>اضغط على "الاشتراكات".</li>
+        <li>اضغط على «الاشتراكات».</li>
         <li>حدد الاشتراك الذي تريد إدارته.</li>
-        <li>اختر "إلغاء الاشتراك" لإيقاف التجديد التلقائي.</li>
+        <li>اختر «إلغاء الاشتراك» لإيقاف التجديد التلقائي.</li>
     </ol>
     <p>يسري الإلغاء في نهاية فترة الفوترة الحالية، وتحتفظ بإمكانية الوصول إلى الميزات المميزة حتى ذلك الحين. لا يقوم المطوّر برد قيمة الأجزاء غير المستخدمة من فترة الاشتراك؛ وتتم معالجة طلبات الاسترداد من قِبل Apple (انظر سياسة الاسترداد أدناه).</p>
-    <p><strong>ملاحظة:</strong> لا يمكن إلغاء عمليات الشراء مدى الحياة لأنها مدفوعات لمرة واحدة ولا تتجدد تلقائياً.</p>
+    <p>ملاحظة: لا يمكن إلغاء عمليات الشراء مدى الحياة لأنها مدفوعات لمرة واحدة ولا تتجدد تلقائياً.</p>
 
     <h2>7. إخلاء المسؤولية الصحية</h2>
     <p>تطبيق ميزان ليس جهازاً طبياً ولا يقدم نصائح طبية أو تشخيصاً أو علاجاً. جميع الحسابات (بما في ذلك مؤشر كتلة الجسم)، وتتبع الخطوات، وروتين التمارين، وأهداف شرب الماء هي لأغراض معلوماتية وللعافية العامة فقط. يجب عليك استشارة طبيب أو مقدم رعاية صحية مؤهل قبل البدء في أي برنامج لياقة أو تغذية جديد، كما يجب عليك التوقف عن ممارسة التمارين وطلب المشورة الطبية إذا شعرت بألم أو دوخة أو عدم ارتياح. أنت توافق على استخدام التطبيق وميزاته على مسؤوليتك الخاصة.</p>
@@ -363,22 +374,22 @@
     <p>تصنيف التطبيق العمري في App Store هو +9، ويسري عليك التصنيف العمري المعروض لبلدك أو منطقتك. باستخدامك للتطبيق، تؤكد أنك تستوفي التصنيف العمري المطبّق في منطقتك. يجب أن تتم عمليات الشراء بواسطة شخص بالغ أو بموافقة أحد الوالدين أو الوصي، ويُنصح الوالدان والأوصياء بالإشراف على استخدام المستخدمين الأصغر سناً لميزات تتبع اللياقة والوزن.</p>
 
     <h2>12. الخصوصية</h2>
-    <p>يخضع استخدامك للتطبيق أيضاً لـ<a data-link="https://sashehri.github.io/DEVHUB/mizan/privacy-policy.html" href="https://sashehri.github.io/DEVHUB/mizan/privacy-policy.html">سياسة الخصوصية</a>. يرجى مراجعتها لفهم كيفية التعامل مع البيانات.</p>
+    <p>يخضع استخدامك للتطبيق أيضاً لسياسة الخصوصية، وهي متاحة داخل التطبيق. يرجى مراجعتها لفهم كيفية التعامل مع البيانات.</p>
 
     <h2>13. إخلاء المسؤولية عن الضمانات</h2>
-    <p>يتم تقديم التطبيق "كما هو" و"حسب التوفر" دون أي ضمانات من أي نوع، صريحة أو ضمنية. لا يضمن مطوّر تطبيق ميزان أن التطبيق سيعمل دون انقطاع أو أنه خالٍ من الأخطاء أو من المكونات الضارة.</p>
+    <p>يتم تقديم التطبيق «كما هو» و«حسب التوفر» دون أي ضمانات من أي نوع، صريحة أو ضمنية. لا يضمن مطوّر تطبيق ميزان أن التطبيق سيعمل دون انقطاع أو أنه خالٍ من الأخطاء أو من المكونات الضارة.</p>
 
     <h2>14. تحديد المسؤولية</h2>
     <p>إلى أقصى حد يسمح به القانون، لن يكون مطوّر تطبيق ميزان مسؤولاً عن أي أضرار غير مباشرة أو عرضية أو خاصة أو تبعية أو عقابية ناتجة عن استخدامك للتطبيق، بما في ذلك على سبيل المثال لا الحصر فقدان البيانات أو فقدان الأرباح أو تلف الجهاز.</p>
 
     <h2>15. سياسة الاسترداد</h2>
-    <p>تتم معالجة جميع عمليات الشراء من خلال نظام الشراء داخل التطبيق من Apple وتخضع لسياسات الاسترداد الخاصة بشركة Apple. يتم إصدار المبالغ المستردة من قِبل Apple وليس من المطوّر. إذا كنت تعتقد أنك تستحق استرداداً، فيجب عليك طلبه مباشرة من Apple من خلال حسابك في App Store، على سبيل المثال عبر <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener" dir="ltr">reportaproblem.apple.com</a>.</p>
+    <p>تتم معالجة جميع عمليات الشراء من خلال نظام الشراء داخل التطبيق من Apple وتخضع لسياسات الاسترداد الخاصة بشركة Apple. يتم إصدار المبالغ المستردة من قِبل Apple وليس من المطوّر. إذا كنت تعتقد أنك تستحق استرداداً، فيجب عليك طلبه مباشرة من Apple من خلال حسابك في App Store، على سبيل المثال عبر <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener" dir="ltr">reportaproblem.apple.com</a></p>
 
     <h2>16. التعديلات على التطبيق</h2>
     <p>يحتفظ مطوّر تطبيق ميزان بالحق في تعديل التطبيق أو أي من ميزاته أو تعليقها أو إيقافها في أي وقت، وسيتم الإشعار المسبق بالتغييرات الجوهرية متى كان ذلك ممكناً بشكل معقول. لا يؤثر أي شيء في هذه الشروط على أي حقوق قد تكون لك بموجب قوانين حماية المستهلك المعمول بها.</p>
 
     <h2>17. التغييرات على الشروط</h2>
-    <p>قد يتم تحديث شروط الاستخدام هذه من وقت لآخر. سيتم نشر التغييرات على هذه الصفحة مع تاريخ سريان محدّث. يُعد استمرار استخدام التطبيق بعد التغييرات قبولاً للشروط المحدّثة.</p>
+    <p>قد يتم تحديث شروط الاستخدام هذه من وقت لآخر. سيتم نشر التغييرات في التطبيق مع تاريخ سريان محدّث. يُعد استمرار استخدام التطبيق بعد التغييرات قبولاً للشروط المحدّثة.</p>
 
     <h2>18. الإنهاء</h2>
     <p>ينتهي ترخيصك لاستخدام التطبيق تلقائياً إذا انتهكت شروط الاستخدام هذه. عند الإنهاء، يجب عليك التوقف عن استخدام التطبيق وحذفه من أجهزتك. ستظل الاشتراكات النشطة سارية حتى نهاية فترة الفوترة.</p>
@@ -387,7 +398,7 @@
     <p>تخضع شروط الاستخدام هذه للقوانين المعمول بها. سيتم حل أي نزاعات ناشئة عن هذه الشروط أو عن استخدامك للتطبيق وفقاً لهذه القوانين.</p>
 
     <h2>20. اتصل بنا</h2>
-    <p>إذا كانت لديك أي أسئلة حول شروط الاستخدام هذه، يمكنك زيارة <a data-link="https://sashehri.github.io/DEVHUB/support.html?app=mizan" href="https://sashehri.github.io/DEVHUB/support.html?app=mizan">صفحة الدعم</a> أو التواصل عبر البريد الإلكتروني: <a href="mailto:saadalshehri91@gmail.com" dir="ltr">saadalshehri91@gmail.com</a>.</p>
+    <p>إذا كانت لديك أي أسئلة حول شروط الاستخدام هذه، راسلنا عبر البريد الإلكتروني: <a href="mailto:saadalshehri91@gmail.com" dir="ltr">saadalshehri91@gmail.com</a></p>
 </main>
 
 <footer>
@@ -407,16 +418,30 @@
 </footer>
 
 <script>
+    function updateThemeButtonLabel() {
+        const isDark = document.body.getAttribute('data-theme') === 'dark';
+        const isAr = document.documentElement.lang === 'ar';
+        const themeBtn = document.getElementById('themeBtn');
+        if (themeBtn) {
+            themeBtn.textContent = isAr
+                ? (isDark ? 'فاتح' : 'داكن')
+                : (isDark ? 'Light' : 'Dark');
+        }
+    }
+
     // Dark Mode Toggle
     function toggleDarkMode() {
         const body = document.body;
         if (body.getAttribute('data-theme') === 'dark') {
             body.removeAttribute('data-theme');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff');
             try { localStorage.setItem('theme', 'light'); } catch (e) {}
         } else {
             body.setAttribute('data-theme', 'dark');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
             try { localStorage.setItem('theme', 'dark'); } catch (e) {}
         }
+        updateThemeButtonLabel();
     }
 
     // Starting language: ?lang= in URL > saved choice > English
@@ -449,6 +474,7 @@
         document.querySelectorAll('[data-en]').forEach(function (el) {
             el.textContent = isAr ? el.dataset.ar : el.dataset.en;
         });
+        updateThemeButtonLabel();
 
         // Carry the language into every internal link
         document.querySelectorAll('a[data-link]').forEach(function (a) {
@@ -475,6 +501,7 @@
     try {
         if (localStorage.getItem('theme') === 'dark') {
             document.body.setAttribute('data-theme', 'dark');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
         }
     } catch (e) {}
 
