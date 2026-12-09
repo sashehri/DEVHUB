@@ -14,6 +14,7 @@
             --text: #09090b;
             --muted: #71717a;
             --border: #e4e4e7;
+            --link: #0066cc;
             --btn-bg: #09090b;
             --btn-text: #ffffff;
             --btn-hover: #27272a;
@@ -26,6 +27,7 @@
             --text: #fafafa;
             --muted: #a1a1aa;
             --border: #27272a;
+            --link: #60a5fa;
             --btn-bg: #fafafa;
             --btn-text: #09090b;
             --btn-hover: #e4e4e7;
@@ -176,8 +178,14 @@
         }
 
         .policy-section a {
-            color: var(--text);
-            font-weight: 600;
+            color: var(--link);
+            text-decoration: underline;
+            font-weight: 500;
+            word-break: break-word;
+        }
+
+        .policy-section a:hover {
+            opacity: 0.85;
         }
 
         footer {
@@ -198,6 +206,7 @@
         .footer-links {
             display: flex;
             gap: 20px;
+            flex-wrap: wrap;
         }
 
         .footer-links a {
@@ -206,10 +215,10 @@
             font-weight: 500;
         }
 
-        .footer-links a:hover {
+        .footer-links a:hover,
+        .footer-links a[aria-current="page"] {
             color: var(--text);
         }
-
 
         .policy-section ul {
             margin: 0 0 12px;
@@ -218,10 +227,6 @@
 
         .policy-section li {
             margin-bottom: 8px;
-        }
-
-        .footer-links {
-            flex-wrap: wrap;
         }
 
         @media (max-width: 680px) {
@@ -252,95 +257,132 @@
         <p class="eyebrow" data-en="Mizan ميزان" data-ar="ميزان Mizan">Mizan ميزان</p>
         <h1 data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</h1>
         <p class="updated"
-           data-en="Last updated: November 29, 2026"
-           data-ar="آخر تحديث: 29 نوفمبر 2026">
-            Last updated: November 29, 2026
+           data-en="Last updated: December 9, 2026"
+           data-ar="آخر تحديث: 9 ديسمبر 2026">
+            Last updated: December 9, 2026
         </p>
     </div>
 
-    <div class="policy-content">
+    <!-- ENGLISH CONTENT -->
+    <div class="policy-content" id="english-content">
         <section class="policy-section">
-            <h2 data-en="1. Data Collection and Storage" data-ar="١. جمع البيانات وتخزينها">
-                1. Data Collection and Storage
-            </h2>
-            <p data-en="Mizan ميزان is designed with a &quot;Privacy First&quot; in consideration as the first priority. All personal data you enter into the app — including your weight, workouts, water intake, and profile information — is stored locally on your device using Apple&#x27;s SwiftData framework. We do not transmit, store, or have access to your personal health or fitness data on any external servers."
-               data-ar="تم تصميم ميزان مع أخذ &quot;الخصوصية أولاً&quot بالإعتبار كأولوية أولى;. يتم تخزين جميع البيانات الشخصية التي تدخلها في التطبيق - بما في ذلك وزنك، وتمارينك، وكمية الماء، ومعلومات ملفك الشخصي - محلياً على جهازك باستخدام إطار عمل SwiftData من Apple. نحن لا ننقل أو نخزن أو نصل إلى بياناتك الصحية أو الرياضية الشخصية على أي خوادم خارجية.">
-                Mizan ميزان is designed with a "Privacy First" architecture. All personal data you enter into the app — including your weight, workouts, water intake, and profile information — is stored locally on your device using Apple's SwiftData framework. We do not transmit, store, or have access to your personal health or fitness data on any external servers.
+            <h2>1. Data Collection and Storage</h2>
+            <p>
+                Mizan ميزان is designed with a “Privacy First” architecture. All personal data you enter into the app — including your weight, workouts, water intake, and profile information — is stored locally on your device using Apple's SwiftData framework. We do not transmit, store, or have access to your personal health or fitness data on any external servers.
             </p>
         </section>
 
         <section class="policy-section">
-            <h2 data-en="2. No Account Required" data-ar="٢. لا يتطلب إنشاء حساب">
-                2. No Account Required
-            </h2>
-            <p data-en="You can use Mizan ميزان without creating an account or submitting personal profile details to our servers."
-               data-ar="يمكنك استخدام تطبيق ميزان دون إنشاء حساب أو إرسال بيانات ملفك الشخصي إلى خوادمنا.">
+            <h2>2. No Account Required</h2>
+            <p>
                 You can use Mizan ميزان without creating an account or submitting personal profile details to our servers.
             </p>
         </section>
 
         <section class="policy-section">
-            <h2 data-en="3. Apple Motion &amp; Fitness (CoreMotion)" data-ar="٣. إطار الحركة واللياقة من Apple (CoreMotion)">
-                3. Apple Motion &amp; Fitness (CoreMotion)
-            </h2>
-            <p data-en="Mizan ميزان uses Apple&#x27;s Motion &amp; Fitness framework, specifically the CoreMotion API, to read your daily step count from your device&#x27;s built-in motion sensor. This data is used solely to display your step progress within the app. We do not collect, transmit, or share your step data with any third parties. Your step data remains on your device at all times."
-               data-ar="يستخدم ميزان إطار الحركة واللياقة (Motion &amp; Fitness) من Apple، وتحديداً واجهة CoreMotion، لقراءة عدد خطواتك اليومية من مستشعر الحركة المدمج في جهازك. تُستخدم هذه البيانات فقط لعرض تقدم خطواتك داخل التطبيق. نحن لا نجمع أو ننقل أو نشارك بيانات خطواتك مع أي أطراف ثالثة. تبقى بيانات خطواتك على جهازك ولا تغادره أبداً.">
+            <h2>3. Apple Motion &amp; Fitness (CoreMotion)</h2>
+            <p>
                 Mizan ميزان uses Apple's Motion &amp; Fitness framework, specifically the CoreMotion API, to read your daily step count from your device's built-in motion sensor. This data is used solely to display your step progress within the app. We do not collect, transmit, or share your step data with any third parties. Your step data remains on your device at all times.
             </p>
         </section>
 
         <section class="policy-section">
-            <h2 data-en="4. In-App Purchases &amp; Subscriptions" data-ar="٤. المشتريات والاشتراكات داخل التطبيق">
-                4. In-App Purchases &amp; Subscriptions
-            </h2>
-            <p data-en="Mizan ميزان offers premium features through auto-renewable subscriptions purchased via the App Store. All transactions are processed securely by Apple. We do not collect, store, or have access to your payment information or Apple ID."
-               data-ar="يقدم ميزان ميزات مميزة عبر اشتراكات تتجدد تلقائياً يتم شراؤها من خلال App Store. تتم معالجة جميع المعاملات بشكل آمن بواسطة Apple. نحن لا نجمع أو نخزن أو نصل إلى معلومات الدفع الخاصة بك أو معرف Apple ID الخاص بك.">
-                Mizan ميزان offers premium features through auto-renewable subscriptions purchased via the App Store. All transactions are processed securely by Apple. We do not collect, store, or have access to your payment information or Apple ID.
-            </p>
-        </section>
-
-        <section class="policy-section">
-            <h2 data-en="5. Data Deletion" data-ar="٥. حذف البيانات">
-                5. Data Deletion
-            </h2>
-            <p data-en="You have full control over your data. You can delete your entire log history and reset your profile at any time by navigating to Settings &gt; &quot;Delete All Data &amp; Start Over&quot; within the app. Deleting the app also removes all of its data from your device."
-               data-ar="لديك السيطرة الكاملة على بياناتك. يمكنك حذف سجل بياناتك بالكامل وإعادة تعيين ملفك الشخصي في أي وقت من خلال الانتقال إلى الإعدادات &gt; &quot;مسح جميع البيانات والبدء من جديد&quot; داخل التطبيق. كما أن حذف التطبيق يزيل جميع بياناته من جهازك.">
-                You have full control over your data. You can delete your entire log history and reset your profile at any time by navigating to Settings &gt; "Delete All Data &amp; Start Over" within the app. Deleting the app also removes all of its data from your device.
-            </p>
-        </section>
-
-        <section class="policy-section">
-            <h2 data-en="6. Third-Party Services &amp; Links" data-ar="٦. خدمات وروابط الجهات الخارجية">
-                6. Third-Party Services &amp; Links
-            </h2>
-            <p data-en="This website and support page may link to external services (such as your email client when contacting support). Any information you send voluntarily via email is used solely to respond to your inquiry."
-               data-ar="قد يحتوي هذا الموقع وصفحة الدعم على روابط لخدمات خارجية (مثل تطبيق البريد الإلكتروني عند التواصل مع الدعم). أي معلومات ترسلها طواعية عبر البريد الإلكتروني تُستخدم فقط للرد على استفسارك.">
-                This website and support page may link to external services (such as your email client when contacting support). Any information you send voluntarily via email is used solely to respond to your inquiry.
-            </p>
-        </section>
-
-        <section class="policy-section">
-            <h2 data-en="7. Changes to This Policy" data-ar="٧. التغييرات على هذه السياسة">
-                7. Changes to This Policy
-            </h2>
-            <p data-en="We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date."
-               data-ar="قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة مع تحديث التاريخ.">
-                We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date.
-            </p>
-        </section>
-
-        <section class="policy-section">
-            <h2 data-en="8. Contact Us" data-ar="٨. اتصل بنا">
-                8. Contact Us
-            </h2>
+            <h2>4. In-App Purchases &amp; Subscriptions</h2>
             <p>
-                <span data-en="If you have any questions about this Privacy Policy, visit the"
-                      data-ar="إذا كانت لديك أي أسئلة حول سياسة الخصوصية هذه، تفضل بزيارة">
-                    If you have any questions about this Privacy Policy, visit the
-                </span>
-                <a href="../support.html?app=mizan" data-en="Support page" data-ar="صفحة الدعم">Support page</a>
-                <span data-en="or email" data-ar="أو راسلنا عبر البريد">or email</span>
-                <a href="mailto:saadalshehri91@gmail.com">saadalshehri91@gmail.com</a>.
+                Mizan ميزان offers premium features through auto-renewable subscriptions and a one-time lifetime purchase made via the App Store. All transactions are processed securely by Apple. We do not collect, store, or have access to your payment information or Apple ID.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>5. Data Deletion</h2>
+            <p>
+                You have full control over your data. You can delete your entire log history and reset your profile at any time by navigating to Settings &gt; “Delete All Data &amp; Start Over” within the app. Deleting the app also removes all of its data from your device.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>6. Third-Party Services &amp; Links</h2>
+            <p>
+                The app may link to external services (such as your email client when contacting support). Any information you send voluntarily via email is used solely to respond to your inquiry.
+            </p>
+            <p>
+                Mizan ميزان relies on Apple services, such as the App Store for purchases and Apple's Motion &amp; Fitness framework for step data. Data handled by Apple is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. Beyond these, the app does not use any third-party analytics, advertising, or tracking services.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>7. Changes to This Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. Any changes will be posted in the app with an updated date.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>8. Contact Us</h2>
+            <p>
+                If you have any questions about this Privacy Policy, email <a href="mailto:saadalshehri91@gmail.com">saadalshehri91@gmail.com</a>.
+            </p>
+        </section>
+    </div>
+
+    <!-- ARABIC CONTENT -->
+    <div class="policy-content" id="arabic-content" style="display: none;">
+        <section class="policy-section">
+            <h2>1. جمع البيانات وتخزينها</h2>
+            <p>
+                تم تصميم ميزان بمعمارية «الخصوصية أولاً». يتم تخزين جميع البيانات الشخصية التي تدخلها في التطبيق — بما في ذلك وزنك وتمارينك وكمية الماء التي تشربها ومعلومات ملفك الشخصي — محلياً على جهازك باستخدام إطار SwiftData من Apple. نحن لا نرسل بياناتك الصحية أو بيانات لياقتك البدنية إلى أي خوادم خارجية، ولا نخزنها فيها، ولا يمكننا الوصول إليها.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>2. لا حاجة لإنشاء حساب</h2>
+            <p>
+                يمكنك استخدام ميزان دون إنشاء حساب أو إرسال تفاصيل ملفك الشخصي إلى خوادمنا.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>3. الحركة واللياقة من Apple (CoreMotion)</h2>
+            <p>
+                يستخدم ميزان إطار الحركة واللياقة (Motion &amp; Fitness) من Apple، وتحديداً واجهة CoreMotion، لقراءة عدد خطواتك اليومية من مستشعر الحركة المدمج في جهازك. تُستخدم هذه البيانات فقط لعرض تقدمك في الخطوات داخل التطبيق. نحن لا نجمع بيانات خطواتك ولا نرسلها ولا نشاركها مع أي جهات خارجية. تبقى بيانات خطواتك على جهازك في جميع الأوقات.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>4. المشتريات داخل التطبيق والاشتراكات</h2>
+            <p>
+                يقدم ميزان ميزات مميزة من خلال الاشتراكات المتجددة تلقائياً وعملية شراء لمرة واحدة مدى الحياة عبر App Store. تتم معالجة جميع المعاملات بشكل آمن بواسطة Apple. نحن لا نجمع معلومات الدفع الخاصة بك أو بيانات Apple ID ولا نخزنها ولا يمكننا الوصول إليها.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>5. حذف البيانات</h2>
+            <p>
+                لديك التحكم الكامل في بياناتك. يمكنك حذف سجل بياناتك بالكامل وإعادة ضبط ملفك الشخصي في أي وقت من خلال الإعدادات &gt; «حذف جميع البيانات والبدء من جديد» داخل التطبيق. كما أن حذف التطبيق يزيل جميع بياناته من جهازك.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>6. الخدمات والروابط الخارجية</h2>
+            <p>
+                قد يحتوي التطبيق على روابط لخدمات خارجية (مثل تطبيق البريد الإلكتروني عند التواصل مع الدعم). تُستخدم أي معلومات ترسلها طوعاً عبر البريد الإلكتروني للرد على استفسارك فقط.
+            </p>
+            <p>
+                يعتمد ميزان على خدمات Apple، مثل App Store للمشتريات وإطار الحركة واللياقة (Motion &amp; Fitness) لبيانات الخطوات. تخضع البيانات التي تعالجها Apple لـ<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">سياسة الخصوصية الخاصة بـ Apple</a>. وفيما عدا ذلك، لا يستخدم التطبيق أي خدمات تحليلات أو إعلانات أو تتبع تابعة لجهات خارجية.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>7. التغييرات على هذه السياسة</h2>
+            <p>
+                قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. ستُنشر أي تغييرات في التطبيق مع تحديث التاريخ.
+            </p>
+        </section>
+
+        <section class="policy-section">
+            <h2>8. اتصل بنا</h2>
+            <p>
+                إذا كانت لديك أي أسئلة حول سياسة الخصوصية هذه، راسلنا عبر البريد الإلكتروني: <a href="mailto:saadalshehri91@gmail.com" dir="ltr">saadalshehri91@gmail.com</a>
             </p>
         </section>
     </div>
@@ -356,8 +398,9 @@
         </div>
         <div class="footer-links">
             <a href="../" data-en="Home" data-ar="الرئيسية">Home</a>
-            <a href="./" data-en="Mizan ميزان" data-ar="Mizan ميزان">Mizan ميزان</a>
-            <a href="./privacy-policy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+            <a href="./" data-en="Mizan ميزان" data-ar="ميزان Mizan">Mizan ميزان</a>
+            <a href="./privacy-policy.html" aria-current="page" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+            <a href="./terms.html" data-en="Terms of Use" data-ar="شروط الاستخدام">Terms of Use</a>
             <a href="../support.html?app=mizan" data-en="Support" data-ar="الدعم">Support</a>
         </div>
     </div>
@@ -400,15 +443,20 @@
 
     function applyLanguage(lang, updateURL = true) {
         const normalized = normalizeLang(lang) || "en";
+        const isAr = normalized === "ar";
         currentLang = normalized;
+
         document.documentElement.lang = normalized;
-        document.documentElement.dir = normalized === "ar" ? "rtl" : "ltr";
+        document.documentElement.dir = isAr ? "rtl" : "ltr";
+
+        document.getElementById("english-content").style.display = isAr ? "none" : "block";
+        document.getElementById("arabic-content").style.display = isAr ? "block" : "none";
 
         document.querySelectorAll("[data-en]").forEach(el => {
             el.textContent = el.getAttribute("data-" + normalized);
         });
 
-        document.title = normalized === "en" ? "Privacy Policy — Mizan ميزان" : "سياسة الخصوصية — ميزان Mizan";
+        document.title = isAr ? "سياسة الخصوصية — ميزان Mizan" : "Privacy Policy — Mizan ميزان";
         updateButtonLabels();
         localStorage.setItem(LANG_KEY, normalized);
         if (updateURL) {
