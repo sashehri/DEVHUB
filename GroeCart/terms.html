@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Terms of Use — GroeCart غروكارت</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #111815;
+            --text-muted: #5A6961;
+            --accent: #1E6B47;
+            --link: #0066cc;
+            --border: #DCE5DF;
+            --card-bg: #F8FAF7;
+        }
+        [data-theme="dark"] {
+            --bg: #000000;
+            --text: #F3F6F4;
+            --text-muted: #9BA8A0;
+            --accent: #34C77B;
+            --link: #60a5fa;
+            --border: #242C27;
+            --card-bg: #121512;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo:hover {
+            text-decoration: none;
+            color: var(--accent);
+        }
+        .controls {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+        .controls button,
+        .controls a {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 8px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            line-height: 1.2;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .controls button:hover,
+        .controls a:hover {
+            background: var(--border);
+            text-decoration: none;
+        }
+        .app-name {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px 24px 0;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--accent);
+            box-sizing: border-box;
+        }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px 24px 40px;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 1.25rem;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: var(--accent);
+        }
+        h3 {
+            font-size: 1.05rem;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p {
+            margin-bottom: 16px;
+        }
+        ul, ol {
+            margin: 0 0 16px;
+            padding-inline-start: 24px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        main a {
+            color: var(--link);
+            text-decoration: underline;
+            word-break: break-word;
+        }
+        main a:hover {
+            opacity: 0.85;
+        }
+        .arabic {
+            direction: rtl;
+            text-align: right;
+        }
+        footer {
+            text-align: center;
+            padding: 32px 24px 40px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+            margin-bottom: 16px;
+        }
+        .footer-links a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        .footer-links a[aria-current="page"] {
+            color: var(--text);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a class="logo" data-link="https://sashehri.github.io/DEVHUB/" href="https://sashehri.github.io/DEVHUB/"
+       data-en="Saad Alshehri" data-ar="سعد الشهري">Saad Alshehri</a>
+    <div class="controls">
+        <a data-link="https://sashehri.github.io/DEVHUB/" href="https://sashehri.github.io/DEVHUB/"
+           data-en="Home" data-ar="الرئيسية">Home</a>
+        <button type="button" onclick="toggleDarkMode()" id="themeBtn" data-en="Dark" data-ar="داكن">Dark</button>
+        <button type="button" onclick="toggleLanguage()" id="langBtn">العربية</button>
+    </div>
+</header>
+
+<div class="app-name">GroeCart غروكارت</div>
+
+<main id="english-content">
+    <h1>Terms of Use</h1>
+    <div class="last-updated">Effective as of: December 12, 2026</div>
+
+    <p>By downloading, installing, or using the GroeCart غروكارت mobile application (“App”), you agree to these Terms of Use. If you do not agree to these terms, please do not use the App.</p>
+
+    <h2>1. License to Use</h2>
+    <p>The developer of GroeCart grants you a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes on iOS devices that you own or control.</p>
+    <p>This license is subject to these Terms of Use, the Apple Media Services Terms and Conditions, and Apple's Standard End User License Agreement (EULA), which can be found at: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
+
+    <h2>2. Description of Service</h2>
+    <p>GroeCart is a grocery list app. You write your items, one per line, and tap “Sort &amp; Add” to have the App organize them into categories. You can create multiple lists and share them as text. The App offers free features and premium features available through a subscription or a one-time lifetime purchase.</p>
+
+    <h2>3. Subscription and Purchase Options</h2>
+    <p>The App offers the following options for accessing premium features:</p>
+    <h3>GroeCart Premium</h3>
+    <ul>
+        <li>Monthly Subscription: An auto-renewing subscription billed monthly at the price displayed in the App.</li>
+        <li>Yearly Subscription: An auto-renewing subscription billed annually at the price displayed in the App.</li>
+        <li>Lifetime Purchase: A one-time purchase providing access to premium features for as long as the App is offered.</li>
+    </ul>
+    <p>Prices are displayed on the App Store and may vary by region. The exact price applicable to you will be shown before you confirm the purchase. Subscription prices may change, and any change to the price of an existing subscription is handled through Apple and, where required, subject to your consent. The Lifetime Purchase price is paid once at the time of purchase and does not change afterwards.</p>
+
+    <h2>4. Premium Features</h2>
+    <p>Premium subscriptions and the lifetime purchase provide access to:</p>
+    <ul>
+        <li>Creating unlimited grocery lists.</li>
+        <li>Sharing and exporting your lists.</li>
+    </ul>
+
+    <h2>5. Payment and Auto-Renewal</h2>
+    <h3>For Subscriptions (Monthly and Yearly)</h3>
+    <ul>
+        <li>Payment will be charged to your Apple ID account at the confirmation of purchase.</li>
+        <li>Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period.</li>
+        <li>The renewal fee will be charged to your account within 24 hours prior to the end of the current period.</li>
+        <li>The cost of renewal will equal the price of your initial subscription unless you are notified otherwise.</li>
+    </ul>
+    <h3>For Lifetime Purchase</h3>
+    <ul>
+        <li>Payment is charged once to your Apple ID account at the confirmation of purchase.</li>
+        <li>The lifetime purchase does not auto-renew and no recurring charges apply after the initial purchase.</li>
+    </ul>
+
+    <h2>6. Managing and Canceling Subscriptions</h2>
+    <p>For monthly and yearly subscriptions, you can manage and cancel your subscription at any time through your Apple ID account settings:</p>
+    <ol>
+        <li>Open the Settings app on your iOS device.</li>
+        <li>Tap your name at the top.</li>
+        <li>Tap “Subscriptions”.</li>
+        <li>Select the subscription you want to manage.</li>
+        <li>Tap “Cancel Subscription” to stop auto-renewal.</li>
+    </ol>
+    <p>Cancellation takes effect at the end of the current billing period, and you keep access to premium features until then. Unused portions of a subscription period are not refunded by the developer; refund requests are handled by Apple (see Refund Policy below).</p>
+    <p>Note: Lifetime purchases cannot be canceled as they are one-time payments that do not auto-renew.</p>
+
+    <h2>7. Lists and Sorting Disclaimer</h2>
+    <p>Items are sorted into categories automatically, and the result may not always be accurate or complete. Please review your lists before shopping or sharing them. GroeCart does not check ingredients, allergens, prices, or product availability, and does not provide dietary or nutritional advice. Always check product labels yourself.</p>
+    <p>Your lists are stored on your device. Deleting the App removes them, and the developer cannot recover them. When you share a list, it is sent through the app or service you choose, which is governed by its own terms and privacy policy.</p>
+
+    <h2>8. Content Usage</h2>
+    <p>Content provided through the App is for personal use only. You may not redistribute, sell, or commercially exploit any content from the App, or use the App in any way that violates applicable laws.</p>
+
+    <h2>9. Intellectual Property</h2>
+    <p>All content, trademarks, logos, and intellectual property in the App are owned by the developer of GroeCart. These Terms do not grant you any rights to use such intellectual property except as expressly stated.</p>
+
+    <h2>10. User Conduct</h2>
+    <p>You agree not to:</p>
+    <ul>
+        <li>Use the App for any illegal purpose.</li>
+        <li>Attempt to reverse engineer, decompile, or modify the App.</li>
+        <li>Interfere with the functionality of the App.</li>
+        <li>Bypass or circumvent any security features or restrictions.</li>
+        <li>Use automated tools to access or download content.</li>
+        <li>Attempt unauthorized access to premium features.</li>
+    </ul>
+
+    <h2>11. Age Requirements</h2>
+    <p>The age rating shown on the App Store for your country or region applies to you. By using the App, you confirm that you meet that age rating. Purchases must be made by an adult or with the permission of a parent or guardian.</p>
+
+    <h2>12. Privacy</h2>
+    <p>Your use of the App is also governed by the <a data-link="https://sashehri.github.io/DEVHUB/GroeCart/privacy-policy.html" href="https://sashehri.github.io/DEVHUB/GroeCart/privacy-policy.html">Privacy Policy</a>, which is also available in the App. Please review it to understand how data is handled.</p>
+
+    <h2>13. Disclaimer of Warranties</h2>
+    <p>The App is provided “AS IS” and “AS AVAILABLE” without warranties of any kind, either express or implied. The developer of GroeCart does not warrant that the App will be uninterrupted, error-free, or free of harmful components.</p>
+
+    <h2>14. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, the developer of GroeCart shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the App, including but not limited to loss of data, loss of profits, or device damage.</p>
+
+    <h2>15. Refund Policy</h2>
+    <p>All purchases are processed through Apple's In-App Purchase system and are subject to Apple's refund policies. Refunds are issued by Apple, not by the developer. If you believe you are entitled to a refund, you must request it directly from Apple through your App Store account, for example at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+
+    <h2>16. Modifications to the App</h2>
+    <p>The developer of GroeCart reserves the right to modify, suspend, or discontinue the App or any features at any time, and will give advance notice of significant changes where reasonably possible. Nothing in these Terms affects any rights you may have under applicable consumer protection laws.</p>
+
+    <h2>17. Changes to These Terms</h2>
+    <p>These Terms of Use may be updated from time to time. Changes will be posted in the App with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated terms.</p>
+
+    <h2>18. Termination</h2>
+    <p>Your license to use the App terminates automatically if you violate these Terms of Use. Upon termination, you must stop using the App and delete it from your devices. Active subscriptions will remain valid until the end of the billing period.</p>
+
+    <h2>19. Governing Law</h2>
+    <p>These Terms of Use are governed by applicable laws. Any disputes arising from these terms or your use of the App will be resolved in accordance with these laws.</p>
+
+    <h2>20. Contact Us</h2>
+    <p>If you have any questions about these Terms of Use, email <a href="mailto:saadalshehri91@gmail.com">saadalshehri91@gmail.com</a>.</p>
+</main>
+
+<main id="arabic-content" class="arabic" style="display: none;">
+    <h1>شروط الاستخدام</h1>
+    <div class="last-updated">اعتباراً من: 12 ديسمبر 2026</div>
+
+    <p>بتنزيل تطبيق غروكارت (GroeCart) للهاتف المحمول («التطبيق») أو تثبيته أو استخدامه، فإنك توافق على شروط الاستخدام هذه. إذا كنت لا توافق على هذه الشروط، يرجى عدم استخدام التطبيق.</p>
+
+    <h2>1. ترخيص الاستخدام</h2>
+    <p>يمنحك مطوّر تطبيق غروكارت ترخيصاً محدوداً وغير حصري وغير قابل للنقل وقابل للإلغاء لاستخدام التطبيق للأغراض الشخصية وغير التجارية على أجهزة iOS التي تملكها أو تتحكم فيها.</p>
+    <p>يخضع هذا الترخيص لشروط الاستخدام هذه ولشروط وأحكام خدمات Apple (Apple Media Services) ولاتفاقية ترخيص المستخدم النهائي القياسية (EULA) الخاصة بشركة Apple، والتي يمكن الاطلاع عليها عبر الرابط التالي: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" dir="ltr">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
+
+    <h2>2. وصف الخدمة</h2>
+    <p>غروكارت تطبيق لقوائم البقالة. تكتب أغراضك، كل غرض في سطر مستقل، ثم تضغط على زر «فرز وإضافة» ليقوم التطبيق بتصنيفها إلى فئات. يمكنك إنشاء عدة قوائم ومشاركتها كنص. يقدم التطبيق ميزات مجانية وميزات مميزة متاحة من خلال الاشتراك أو الشراء لمرة واحدة مدى الحياة.</p>
+
+    <h2>3. خيارات الاشتراك والشراء</h2>
+    <p>يقدم التطبيق الخيارات التالية للوصول إلى الميزات المميزة:</p>
+    <h3>غروكارت بريميوم (GroeCart Premium)</h3>
+    <ul>
+        <li>الاشتراك الشهري: اشتراك متجدد تلقائياً يتم فوترته شهرياً بالسعر المعروض في التطبيق.</li>
+        <li>الاشتراك السنوي: اشتراك متجدد تلقائياً يتم فوترته سنوياً بالسعر المعروض في التطبيق.</li>
+        <li>الشراء مدى الحياة: شراء لمرة واحدة يوفر الوصول إلى الميزات المميزة طالما كان التطبيق متاحاً.</li>
+    </ul>
+    <p>تُعرض الأسعار في App Store وقد تختلف حسب المنطقة. سيظهر لك السعر الدقيق المطبّق عليك قبل تأكيد الشراء. قد تتغير أسعار الاشتراكات، وتتم إدارة أي تغيير في سعر اشتراك قائم من خلال Apple، وبموافقتك عندما يتطلب ذلك. يُدفع سعر الشراء مدى الحياة مرة واحدة عند الشراء ولا يتغير بعد ذلك.</p>
+
+    <h2>4. الميزات المميزة</h2>
+    <p>توفر الاشتراكات المميزة والشراء مدى الحياة الوصول إلى:</p>
+    <ul>
+        <li>إنشاء عدد غير محدود من قوائم البقالة.</li>
+        <li>مشاركة قوائمك وتصديرها.</li>
+    </ul>
+
+    <h2>5. الدفع والتجديد التلقائي</h2>
+    <h3>للاشتراكات (الشهرية والسنوية)</h3>
+    <ul>
+        <li>سيتم خصم المبلغ من حساب Apple ID الخاص بك عند تأكيد الشراء.</li>
+        <li>تتجدد الاشتراكات تلقائياً ما لم يتم إيقاف التجديد التلقائي قبل 24 ساعة على الأقل من نهاية الفترة الحالية.</li>
+        <li>سيتم خصم رسوم التجديد من حسابك خلال 24 ساعة قبل نهاية الفترة الحالية.</li>
+        <li>ستكون تكلفة التجديد مساوية لسعر اشتراكك الأولي ما لم يتم إخطارك بخلاف ذلك.</li>
+    </ul>
+    <h3>للشراء مدى الحياة</h3>
+    <ul>
+        <li>يتم خصم المبلغ مرة واحدة من حساب Apple ID الخاص بك عند تأكيد الشراء.</li>
+        <li>الشراء مدى الحياة لا يتجدد تلقائياً ولا تُفرض أي رسوم متكررة بعد الشراء الأولي.</li>
+    </ul>
+
+    <h2>6. إدارة الاشتراكات وإلغاؤها</h2>
+    <p>بالنسبة للاشتراكات الشهرية والسنوية، يمكنك إدارة اشتراكك وإلغاؤه في أي وقت من خلال إعدادات حساب Apple ID:</p>
+    <ol>
+        <li>افتح تطبيق الإعدادات على جهاز iOS الخاص بك.</li>
+        <li>اضغط على اسمك في الأعلى.</li>
+        <li>اضغط على «الاشتراكات».</li>
+        <li>حدد الاشتراك الذي تريد إدارته.</li>
+        <li>اختر «إلغاء الاشتراك» لإيقاف التجديد التلقائي.</li>
+    </ol>
+    <p>يسري الإلغاء في نهاية فترة الفوترة الحالية، وتحتفظ بإمكانية الوصول إلى الميزات المميزة حتى ذلك الحين. لا يقوم المطوّر برد قيمة الأجزاء غير المستخدمة من فترة الاشتراك؛ وتتم معالجة طلبات الاسترداد من قِبل Apple (انظر سياسة الاسترداد أدناه).</p>
+    <p>ملاحظة: لا يمكن إلغاء عمليات الشراء مدى الحياة لأنها مدفوعات لمرة واحدة ولا تتجدد تلقائياً.</p>
+
+    <h2>7. إخلاء المسؤولية عن القوائم والفرز</h2>
+    <p>يتم تصنيف الأغراض إلى فئات بشكل تلقائي، وقد لا تكون النتيجة دقيقة أو كاملة دائماً. يرجى مراجعة قوائمك قبل التسوق أو مشاركتها. لا يقوم غروكارت بفحص المكونات أو مسببات الحساسية أو الأسعار أو توفر المنتجات، ولا يقدم نصائح غذائية. تحقق دائماً من ملصقات المنتجات بنفسك.</p>
+    <p>تُخزَّن قوائمك على جهازك. يؤدي حذف التطبيق إلى حذفها، ولا يستطيع المطوّر استرجاعها. عند مشاركة قائمة، يتم إرسالها عبر التطبيق أو الخدمة التي تختارها، والتي تخضع لشروطها وسياسة الخصوصية الخاصة بها.</p>
+
+    <h2>8. استخدام المحتوى</h2>
+    <p>المحتوى المقدم من خلال التطبيق مخصص للاستخدام الشخصي فقط. لا يجوز لك إعادة توزيع أي محتوى من التطبيق أو بيعه أو استغلاله تجارياً، أو استخدام التطبيق بأي طريقة تنتهك القوانين المعمول بها.</p>
+
+    <h2>9. الملكية الفكرية</h2>
+    <p>جميع المحتويات والعلامات التجارية والشعارات والملكية الفكرية في التطبيق مملوكة لمطوّر تطبيق غروكارت. لا تمنحك هذه الشروط أي حقوق لاستخدام هذه الملكية الفكرية إلا كما هو منصوص عليه صراحةً.</p>
+
+    <h2>10. سلوك المستخدم</h2>
+    <p>توافق على عدم:</p>
+    <ul>
+        <li>استخدام التطبيق لأي غرض غير قانوني.</li>
+        <li>محاولة الهندسة العكسية للتطبيق أو فك تجميعه أو تعديله.</li>
+        <li>التدخل في وظائف التطبيق.</li>
+        <li>تجاوز أو التحايل على أي ميزات أمان أو قيود.</li>
+        <li>استخدام أدوات آلية للوصول إلى المحتوى أو تنزيله.</li>
+        <li>محاولة الوصول غير المصرح به إلى الميزات المميزة.</li>
+    </ul>
+
+    <h2>11. متطلبات العمر</h2>
+    <p>يسري عليك التصنيف العمري المعروض في App Store لبلدك أو منطقتك. باستخدامك للتطبيق، تؤكد أنك تستوفي هذا التصنيف العمري. يجب أن تتم عمليات الشراء بواسطة شخص بالغ أو بموافقة أحد الوالدين أو الوصي.</p>
+
+    <h2>12. الخصوصية</h2>
+    <p>يخضع استخدامك للتطبيق أيضاً <a data-link="https://sashehri.github.io/DEVHUB/GroeCart/privacy-policy.html" href="https://sashehri.github.io/DEVHUB/GroeCart/privacy-policy.html">لسياسة الخصوصية</a>، وهي متاحة كذلك داخل التطبيق. يرجى مراجعتها لفهم كيفية التعامل مع البيانات.</p>
+
+    <h2>13. إخلاء المسؤولية عن الضمانات</h2>
+    <p>يتم تقديم التطبيق «كما هو» و«حسب التوفر» دون أي ضمانات من أي نوع، صريحة أو ضمنية. لا يضمن مطوّر تطبيق غروكارت أن التطبيق سيعمل دون انقطاع أو أنه خالٍ من الأخطاء أو من المكونات الضارة.</p>
+
+    <h2>14. تحديد المسؤولية</h2>
+    <p>إلى أقصى حد يسمح به القانون، لن يكون مطوّر تطبيق غروكارت مسؤولاً عن أي أضرار غير مباشرة أو عرضية أو خاصة أو تبعية أو عقابية ناتجة عن استخدامك للتطبيق، بما في ذلك على سبيل المثال لا الحصر فقدان البيانات أو فقدان الأرباح أو تلف الجهاز.</p>
+
+    <h2>15. سياسة الاسترداد</h2>
+    <p>تتم معالجة جميع عمليات الشراء من خلال نظام الشراء داخل التطبيق من Apple وتخضع لسياسات الاسترداد الخاصة بشركة Apple. يتم إصدار المبالغ المستردة من قِبل Apple وليس من المطوّر. إذا كنت تعتقد أنك تستحق استرداداً، فيجب عليك طلبه مباشرة من Apple من خلال حسابك في App Store، على سبيل المثال عبر <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener" dir="ltr">reportaproblem.apple.com</a></p>
+
+    <h2>16. التعديلات على التطبيق</h2>
+    <p>يحتفظ مطوّر تطبيق غروكارت بالحق في تعديل التطبيق أو أي من ميزاته أو تعليقها أو إيقافها في أي وقت، وسيتم الإشعار المسبق بالتغييرات الجوهرية متى كان ذلك ممكناً بشكل معقول. لا يؤثر أي شيء في هذه الشروط على أي حقوق قد تكون لك بموجب قوانين حماية المستهلك المعمول بها.</p>
+
+    <h2>17. التغييرات على الشروط</h2>
+    <p>قد يتم تحديث شروط الاستخدام هذه من وقت لآخر. سيتم نشر التغييرات في التطبيق مع تاريخ سريان محدّث. يُعد استمرار استخدام التطبيق بعد التغييرات قبولاً للشروط المحدّثة.</p>
+
+    <h2>18. الإنهاء</h2>
+    <p>ينتهي ترخيصك لاستخدام التطبيق تلقائياً إذا انتهكت شروط الاستخدام هذه. عند الإنهاء، يجب عليك التوقف عن استخدام التطبيق وحذفه من أجهزتك. ستظل الاشتراكات النشطة سارية حتى نهاية فترة الفوترة.</p>
+
+    <h2>19. القانون الحاكم</h2>
+    <p>تخضع شروط الاستخدام هذه للقوانين المعمول بها. سيتم حل أي نزاعات ناشئة عن هذه الشروط أو عن استخدامك للتطبيق وفقاً لهذه القوانين.</p>
+
+    <h2>20. اتصل بنا</h2>
+    <p>إذا كانت لديك أي أسئلة حول شروط الاستخدام هذه، راسلنا عبر البريد الإلكتروني: <a href="mailto:saadalshehri91@gmail.com" dir="ltr">saadalshehri91@gmail.com</a></p>
+</main>
+
+<footer>
+    <nav class="footer-links">
+        <a data-link="https://sashehri.github.io/DEVHUB/" href="https://sashehri.github.io/DEVHUB/"
+           data-en="Home" data-ar="الرئيسية">Home</a>
+        <a data-link="https://sashehri.github.io/DEVHUB/GroeCart/" href="https://sashehri.github.io/DEVHUB/GroeCart/"
+           data-en="GroeCart غروكارت" data-ar="غروكارت GroeCart">GroeCart غروكارت</a>
+        <a data-link="https://sashehri.github.io/DEVHUB/GroeCart/privacy-policy.html" href="https://sashehri.github.io/DEVHUB/GroeCart/privacy-policy.html"
+           data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+        <a data-link="https://sashehri.github.io/DEVHUB/GroeCart/terms.html" href="https://sashehri.github.io/DEVHUB/GroeCart/terms.html"
+           aria-current="page" data-en="Terms of Use" data-ar="شروط الاستخدام">Terms of Use</a>
+        <a data-link="https://sashehri.github.io/DEVHUB/support.html?app=groecart" href="https://sashehri.github.io/DEVHUB/support.html?app=groecart"
+           data-en="Support" data-ar="الدعم">Support</a>
+    </nav>
+    <div data-en="© 2026 Saad Alshehri. All rights reserved." data-ar="© 2026 سعد الشهري. جميع الحقوق محفوظة.">© 2026 Saad Alshehri. All rights reserved.</div>
+</footer>
+
+<script>
+    function updateThemeButtonLabel() {
+        const isDark = document.body.getAttribute('data-theme') === 'dark';
+        const isAr = document.documentElement.lang === 'ar';
+        const themeBtn = document.getElementById('themeBtn');
+        if (themeBtn) {
+            themeBtn.textContent = isAr
+                ? (isDark ? 'فاتح' : 'داكن')
+                : (isDark ? 'Light' : 'Dark');
+        }
+    }
+
+    // Dark Mode Toggle
+    function toggleDarkMode() {
+        const body = document.body;
+        if (body.getAttribute('data-theme') === 'dark') {
+            body.removeAttribute('data-theme');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff');
+            try { localStorage.setItem('theme', 'light'); } catch (e) {}
+        } else {
+            body.setAttribute('data-theme', 'dark');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
+            try { localStorage.setItem('theme', 'dark'); } catch (e) {}
+        }
+        updateThemeButtonLabel();
+    }
+
+    // Starting language: ?lang= in URL > saved choice > English
+    function getInitialLang() {
+        try {
+            const fromUrl = new URLSearchParams(window.location.search).get('lang');
+            if (fromUrl === 'ar' || fromUrl === 'en') return fromUrl;
+        } catch (e) {}
+        try {
+            const saved = localStorage.getItem('lang');
+            if (saved === 'ar' || saved === 'en') return saved;
+        } catch (e) {}
+        return 'en';
+    }
+
+    function setLanguage(lang) {
+        const isAr = lang === 'ar';
+
+        document.getElementById('english-content').style.display = isAr ? 'none' : 'block';
+        document.getElementById('arabic-content').style.display = isAr ? 'block' : 'none';
+        document.getElementById('langBtn').innerText = isAr ? 'English' : 'العربية';
+
+        document.documentElement.lang = lang;
+        document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+        document.title = isAr
+            ? 'شروط الاستخدام — GroeCart غروكارت'
+            : 'Terms of Use — GroeCart غروكارت';
+
+        // Translate header/footer labels
+        document.querySelectorAll('[data-en]').forEach(function (el) {
+            el.textContent = isAr ? el.dataset.ar : el.dataset.en;
+        });
+        updateThemeButtonLabel();
+
+        // Carry the language into every internal link
+        document.querySelectorAll('a[data-link]').forEach(function (a) {
+            const url = new URL(a.dataset.link);
+            url.searchParams.set('lang', lang);
+            a.href = url.toString();
+        });
+
+        // Keep the address bar in sync so the page can be shared in either language
+        try {
+            const current = new URL(window.location.href);
+            current.searchParams.set('lang', lang);
+            window.history.replaceState(null, '', current.toString());
+        } catch (e) {}
+
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+
+    function toggleLanguage() {
+        setLanguage(document.documentElement.lang === 'ar' ? 'en' : 'ar');
+    }
+
+    // Load saved theme preference
+    try {
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.setAttribute('data-theme', 'dark');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
+        }
+    } catch (e) {}
+
+    // Initialize language
+    setLanguage(getInitialLang());
+</script>
+
+</body>
+</html>
